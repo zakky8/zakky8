@@ -25,7 +25,7 @@ Bug fixes in open-source projects. I test on Windows, where fewer people do. Ope
 - [tldr-pages/tldr#22491](https://github.com/tldr-pages/tldr/pull/22491): kioclient: add page (merged 2026-05-26)
 - [tldr-pages/tldr#22462](https://github.com/tldr-pages/tldr/pull/22462): dagger: add page (merged 2026-05-19)
 
-<sub>Updated daily. Last checked 2026-11.</sub>
+<sub>Updated daily. Last checked 2026-12.</sub>
 <!-- oss-prs:end -->
 
 See [all my pull requests to other projects](https://github.com/search?q=author%3Azakky8+is%3Apr+-user%3Azakky8&type=pullrequests&s=created&o=desc).
