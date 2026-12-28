@@ -18,7 +18,6 @@ Bug fixes in open-source projects. I test on Windows, where fewer people do. Ope
 
 <!-- oss-prs:start -->
 - [aws/aws-lambda-builders#982](https://github.com/aws/aws-lambda-builders/pull/982): fix: skip Visual Studio's .vs folder when copying source (open since 2026-11-29)
-- [ray-project/ray#68647](https://github.com/ray-project/ray/pull/68647): \[tune\] Add a trial\_name column to ResultGrid.get\_dataframe() (open since 2026-11-29)
 - [tldr-pages/tldr#22489](https://github.com/tldr-pages/tldr/pull/22489): syft: add page (merged 2026-06-19)
 - [tldr-pages/tldr#22490](https://github.com/tldr-pages/tldr/pull/22490): helmfile: add page (merged 2026-06-05)
 - [tldr-pages/tldr#22461](https://github.com/tldr-pages/tldr/pull/22461): fc-scan: add page (merged 2026-06-03)
