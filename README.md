@@ -1,4 +1,4 @@
-# Hi, I'm Zakky
+# Hi, I'm ZAKKY
 
 I wear a lot of hats. I lead development and security, manage and moderate communities, and handle technical support. I build websites and bots, write docs, and I'm a beginner at mobile apps. That's the short list, and I pick up whatever a project needs. These days most of my time goes into security research and AI agents: how language models fail, how to measure it honestly, and how to build agents that stay within the limits you set.
 
@@ -10,11 +10,11 @@ Bug fixes in open-source projects. I test on Windows, where fewer people do. Ope
 
 ## Projects
 
-- **[deskhawk](https://github.com/zakky8/deskhawk)** ([site](https://zakky8.github.io/deskhawk/)): Open-source computer use tool for AI agents on Windows. It reads apps as text, clicks and types, and reports what changed after each step, with a stop key and an app limit. It is built and tested on Windows 11; macOS has run in CI only, Linux in CI and on virtual displays. Latest release: [v0.2.1](https://github.com/zakky8/deskhawk/releases/tag/v0.2.1).
+- **[deskhawk](https://github.com/zakky8/deskhawk)** ([site](https://zakky8.github.io/deskhawk/)): Open-source computer use tool for AI agents on Windows. It reads apps as text, clicks and types, and reports what changed after each step, with a stop key and an app limit. It is built and tested on Windows 11; macOS has run in CI only, Linux in CI and on virtual displays. Latest release: [v0.2.2](https://github.com/zakky8/deskhawk/releases/tag/v0.2.2).
 - **[llm-jailbreak-taxonomy](https://github.com/zakky8/llm-jailbreak-taxonomy)** ([site](https://zakky8.github.io/llm-jailbreak-taxonomy/)): 40 jailbreak patterns in 10 categories, each tied to the safety assumption it breaks. It ships an evaluation harness; results so far are simulated and the live run is pending. The changelog lists the claims I retracted. Latest release: [v4.2.1](https://github.com/zakky8/llm-jailbreak-taxonomy/releases/tag/v4.2.1).
 - **[TENET](https://github.com/zakky8/TENET)** ([site](https://zakky8.github.io/TENET/)): TypeScript agent framework with tool-call approval, audit trails and hallucination checks in its core. One config runs the same agent on Discord, Slack, Telegram, Teams, the web, REST and gRPC. 1,328 tests run in CI.
 - **[web-optimization](https://github.com/zakky8/web-optimization)** ([site](https://zakky8.github.io/web-optimization/)): Three.js and WebGL performance reference in 48 topics, from WebGPU and shaders to mobile, with sourced corrections to claims many tutorials repeat.
-- **[mtproto-proxy-pro](https://github.com/zakky8/mtproto-proxy-pro)** ([site](https://zakky8.github.io/mtproto-proxy-pro/)): Telegram MTProto proxy list, re-tested about twice a day. The top FakeTLS proxies are also TCP-tested from inside Iran, Russia and other censored networks.
+- **[mtproto-proxy-pro](https://github.com/zakky8/mtproto-proxy-pro)** ([site](https://zakky8.github.io/mtproto-proxy-pro/)): Free Telegram proxies that last. Each one has brought back a real answer from Telegram, three times in a row. The whole list is tested again every week, and computers inside Iran and Russia try to reach some of the proxies.
 
 ## Open source
 
