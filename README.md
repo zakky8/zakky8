@@ -2,6 +2,8 @@
 
 I wear a lot of hats. I lead development and security, manage and moderate communities, and handle technical support. I build websites and bots, write docs, and I'm a beginner at mobile apps. That's the short list, and I pick up whatever a project needs. These days most of my time goes into security research and AI agents: how language models fail, how to measure it honestly, and how to build agents that stay within the limits you set.
 
+My website is [teamzakky.com](https://teamzakky.com/). It has live demos of my projects, and a check that shows what can trick your AI agent.
+
 ## What I'm working on
 
 Bug fixes in open-source projects. I test on Windows, where fewer people do. Open now: custom trial names in Ray Tune's results table ([ray#68647](https://github.com/ray-project/ray/pull/68647)), and a fix for AWS SAM builds that fail on Windows while Visual Studio is open ([aws-lambda-builders#982](https://github.com/aws/aws-lambda-builders/pull/982)).
